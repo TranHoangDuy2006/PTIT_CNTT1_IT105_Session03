@@ -1,0 +1,1 @@
+Khi người dùng chọn “Xem chi tiết phim”, hệ thống hiển thị thông tin phim. Trong quá trình đó, người dùng có thể mở xem trailer hoặc xem bình luận — hai chức năng này luôn là một phần của hành động xem chi tiết phim, nên dùng quan hệ <<include>>. 

@@ -1,0 +1,8 @@
+Actor: Khách hàng.
+
+Use case chính: Đặt hàng.
+
+Use case bắt buộc đi kèm: Kiểm tra giỏ hàng, Tính phí vận chuyển.
+
+Quan hệ: Đặt hàng —<<include>>→ Kiểm tra giỏ hàng; Đặt hàng —<<include>>→ Tính phí vận chuyển.
+Hai mũi tên đứt nét được gắn nhãn <<include>> là “dây include”.
